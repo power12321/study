@@ -7,7 +7,7 @@ int n,m;
 vector<int> vis;
 vector<int> dp;
 vector<vector<int>> table;
-int dfs(int x)
+int dfs(int x)//
 {
     if(table[x].empty())
     {
