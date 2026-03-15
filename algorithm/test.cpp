@@ -1,9 +1,11 @@
 #include <iostream>
+#include<algorithm>
+#include<vector>
+#include<iomanip>
 using namespace std;
 
 int main() {
-    cout << " casdasC++ standard: " << __cplusplus << endl;
-    // 应该输出 202002L 表示 C++20
-    //
+    int a=-11;
+    cout<<setw(4)<<a<<setw(4)<<a<<setw(4)<<"a"<<endl;;
     return 0;
 }
